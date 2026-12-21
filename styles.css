@@ -194,12 +194,6 @@ main{
     background-position: center;
 }
 
-.carte-douceur::before{
-    background-image: linear-gradient(rgba(11, 12, 14, 0.8), rgba(11, 12, 14, 0.8)), url('images/douceur.jpg');
-    background-size: cover ;
-    background-position: center 65%;
-}
-
 .carte-fantome::before{
     background-image: linear-gradient(rgba(11, 12, 14, 0.8), rgba(11, 12, 14, 0.8)), url('images/fantome.png');
     background-size: cover ;
@@ -264,6 +258,20 @@ main{
     background-size: cover ;
     background-position: center 50%;
 }
+
+.carte-noel::before{
+    background-image: linear-gradient(rgba(11, 12, 14, 0.8), rgba(11, 12, 14, 0.8)), url('images/noel.jpg');
+    background-size: cover ;
+    background-position: center 60%;
+}
+
+.carte-peluche::before{
+    background-image: linear-gradient(rgba(11, 12, 14, 0.8), rgba(11, 12, 14, 0.8)), url('images/ours2.jpg');
+    background-size: cover ;
+    background-position: center 20%;
+}
+
+
 
 .carte:hover::before{
     opacity: 1;
@@ -486,4 +494,30 @@ footer a:hover {
     .conteneur-texte p {
         text-align: left;
     }
+}
+
+.avertissement-spoils {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    max-width: 640px;
+    margin: 1.5rem auto 2rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid rgba(214, 160, 60, 0.45);
+    border-left: 4px solid #d6a03c;
+    border-radius: 6px;
+    background: rgba(214, 160, 60, 0.08);
+    font-family: "Inter", sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.avertissement-spoils p {
+    margin: 0;
+}
+
+.avertissement-icone {
+    font-size: 1.3rem;
+    line-height: 1.2;
+    color: #d6a03c;
 }
